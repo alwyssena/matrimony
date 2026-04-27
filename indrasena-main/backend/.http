@@ -1,0 +1,37 @@
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "testuser",
+  "email": "user@gmail.com",
+  "password": "1"
+} 
+
+
+
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "user@gmail.com",
+  "password": "1"
+}
+
+###
+GET http://localhost:5000/api/home
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTg4NmY4YTQzMjlmNDIxYzk3ZjQxNSIsImlhdCI6MTc3Njg1NTE4MSwiZXhwIjoxNzc2ODU4NzgxfQ.PfGP_r6bGMAvGS8U8ieWKA_33dCT8DhuFxqrJQ1AH_w
+
+
+
+###
+POST http://localhost:5000/api/home/data
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTg4NmY4YTQzMjlmNDIxYzk3ZjQxNSIsImlhdCI6MTc3Njg1NTE4MSwiZXhwIjoxNzc2ODU4NzgxfQ.PfGP_r6bGMAvGS8U8ieWKA_33dCT8DhuFxqrJQ1AH_w
+Content-Type: application/json
+
+{
+  "message": "This is a protected route"
+}
+
+
